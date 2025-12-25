@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1 class="game-title">Tic Tac Toe</h1>
+
+        <!-- Custom Alert Box (Initially Hidden) -->
+        <div id="alert-box" class="alert-box" style="display: none;">
+            <p id="alert-message"></p>
+            <button class="new-game-btn" onclick="resetGame()">New Game</button>
+        </div>
+
+        <div id="game-board" class="board">
+            <div class="row">
+                <div class="cell" onclick="makeMove(0)"></div>
+                <div class="cell" onclick="makeMove(1)"></div>
+                <div class="cell" onclick="makeMove(2)"></div>
+            </div>
+            <div class="row">
+                <div class="cell" onclick="makeMove(3)"></div>
+                <div class="cell" onclick="makeMove(4)"></div>
+                <div class="cell" onclick="makeMove(5)"></div>
+            </div>
+            <div class="row">
+                <div class="cell" onclick="makeMove(6)"></div>
+                <div class="cell" onclick="makeMove(7)"></div>
+                <div class="cell" onclick="makeMove(8)"></div>
+            </div>
+        </div>
+
+        <!-- Restart Button Below the Board -->
+        <button id="restart-btn" class="restart-btn" onclick="resetGame()">Restart</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
